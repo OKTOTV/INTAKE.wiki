@@ -27,7 +27,7 @@ Setup your Database based on the settings in your parameters.yml.
 `php app/console doctrine:database:create`
 `php app/console doctrine:schema:update --force`
 
-Setup your first Administrator
+## Setup your first Administrator
 
 `php app/console intake:warmup`
 `php app/console intake:create_admin --name="YOURNAME" --email="YOUREMAIL" --password="YOURPASSWORD"`
