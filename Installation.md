@@ -22,6 +22,10 @@ Use composer to install all packages used by INTAKE. (You should be in the proje
 
 This command will ask you various, on your setup depending questions. You can find all of them in app/config/parameters.yml if you wish to change them.
 
+## Big File Downloads
+If you plan to use INTAKE with very large Files (bigger than 100MB) you should consider installing xsendfile_mod to your Webserver. If you do that, set `xsendfile: yes` in your parameters.yml
+You can find more about xsendfile [here](https://tn123.org/mod_xsendfile/)   
+
 # INTAKE First Setup
 Setup your Database based on the settings in your parameters.yml.
 `php app/console doctrine:database:create`
