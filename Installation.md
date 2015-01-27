@@ -34,7 +34,7 @@ Setup your Database based on the settings in your parameters.yml.
 ## Setup your first Administrator
 
 `php app/console intake:warmup`
-`php app/console intake:create_admin --name="YOURNAME" --email="YOUREMAIL" --password="YOURPASSWORD"`
+`php app/console intake:create_admin --name="YOURNAME" --email="YOUREMAIL"`
 
 If you experience a white page now, try clearing your cache
 `php app/console cache:clear`
